@@ -1,0 +1,26 @@
+{
+  "name": "La Borda Barra Fría",
+  "short_name": "La Borda",
+  "description": "Catálogo digital de mariscos frescos. Aguachiles, ceviches y tostadas preparados al momento. Pide por WhatsApp.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#0e3e52",
+  "lang": "es-MX",
+  "icons": [
+    {
+      "src": "assets/logo/logo-mark-navy.jpg",
+      "sizes": "500x500",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/logo/logo-white-on-navy.jpg",
+      "sizes": "1075x1075",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

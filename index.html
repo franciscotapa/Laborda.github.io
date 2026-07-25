@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+  <!-- ===================== SEO ===================== -->
+  <title>La Borda Barra Fría | Mariscos frescos y aguachiles en Boca del Río</title>
+  <meta name="description" content="Catálogo digital de La Borda Barra Fría: aguachiles, ceviches y tostadas de mariscos frescos preparados al momento en Boca del Río, Veracruz. Pide directo por WhatsApp." />
+  <meta name="keywords" content="mariscos, aguachile, ceviche, barra fría, Boca del Río, Veracruz, tostadas de mariscos, comida del mar" />
+  <meta name="author" content="La Borda Barra Fría" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://labordabarrafria.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant.menu" />
+  <meta property="og:site_name" content="La Borda Barra Fría" />
+  <meta property="og:title" content="La Borda Barra Fría | Mariscos frescos y aguachiles" />
+  <meta property="og:description" content="Aguachiles, ceviches y tostadas de mariscos frescos preparados al momento. Pide directo por WhatsApp, sin filas ni complicaciones." />
+  <meta property="og:image" content="assets/logo/logo-white-on-navy.jpg" />
+  <meta property="og:url" content="https://labordabarrafria.com/" />
+  <meta property="og:locale" content="es_MX" />
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="La Borda Barra Fría | Mariscos frescos y aguachiles" />
+  <meta name="twitter:description" content="Catálogo digital de mariscos frescos. Pide por WhatsApp en minutos." />
+  <meta name="twitter:image" content="assets/logo/logo-white-on-navy.jpg" />
+
+  <!-- Favicon / PWA -->
+  <link rel="icon" type="image/jpeg" href="assets/logo/logo-mark-navy.jpg" />
+  <link rel="apple-touch-icon" href="assets/logo/logo-white-on-navy.jpg" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#0E3E52" />
+
+  <!-- ===================== Fuentes ===================== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind CSS (config personalizado con la paleta de marca) -->
+  <script>
+    tailwind = { config: {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              50: '#f1f8fa', 100: '#d9ecf1', 200: '#b3d8e3', 300: '#83bccd',
+              400: '#4f9db3', 500: '#307f97', 600: '#22677c', 700: '#1b5265',
+              800: '#0e3e52', 900: '#0a2a38', 950: '#061b24'
+            },
+            lemon: { 300: '#f6d778', 400: '#f2c14e', 500: '#e8ac1f' },
+            whatsapp: { DEFAULT: '#25D366', dark: '#1DA851' }
+          },
+          fontFamily: {
+            display: ['"Fraunces"', 'serif'],
+            heading: ['"Baloo 2"', 'cursive'],
+            body: ['"Nunito"', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 10px 30px -12px rgba(10, 42, 56, 0.25)',
+            'card-hover': '0 20px 40px -12px rgba(10, 42, 56, 0.35)'
+          }
+        }
+      }
+    }};
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body class="bg-white text-navy-900 font-body antialiased">
+
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header id="site-header" class="fixed top-0 inset-x-0 z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="#hero" class="flex items-center gap-2 shrink-0" aria-label="La Borda Barra Fría - Inicio">
+          <img src="assets/logo/logo-mark-navy.jpg" alt="Logo La Borda Barra Fría" class="h-10 w-10 md:h-12 md:w-12 rounded-full object-cover shadow-sm" width="48" height="48" />
+          <span class="font-heading font-bold text-lg md:text-xl leading-tight text-navy-900 header-brand-text">La Borda<span class="block text-[0.65rem] md:text-xs font-body font-semibold tracking-widest uppercase text-navy-600">Barra Fría</span></span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-8 font-heading font-semibold text-navy-800" aria-label="Navegación principal">
+          <a href="#menu" class="nav-link">Menú</a>
+          <a href="#nosotros" class="nav-link">Por qué elegirnos</a>
+          <a href="#testimonios" class="nav-link">Testimonios</a>
+          <a href="#ubicacion" class="nav-link">Ubicación</a>
+        </nav>
+
+        <div class="flex items-center gap-2 md:gap-3">
+          <span id="open-status" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-heading font-bold px-3 py-1.5 rounded-full border">
+            <span class="w-2 h-2 rounded-full" id="open-status-dot"></span>
+            <span id="open-status-text">Consultando horario…</span>
+          </span>
+
+          <button id="search-toggle" type="button" class="icon-btn" aria-label="Buscar productos" aria-expanded="false">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+          <button id="share-btn" type="button" class="icon-btn hidden sm:inline-flex" aria-label="Compartir menú">
+            <i class="fa-solid fa-share-nodes"></i>
+          </button>
+
+          <button id="cart-toggle" type="button" class="icon-btn relative" aria-label="Ver carrito de pedido">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <span id="cart-count" class="cart-badge hidden">0</span>
+          </button>
+
+          <button id="mobile-menu-toggle" type="button" class="icon-btn lg:hidden" aria-label="Abrir menú de navegación" aria-expanded="false">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Buscador desplegable -->
+      <div id="search-bar" class="search-bar">
+        <div class="relative py-3">
+          <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-navy-400"></i>
+          <input id="search-input" type="search" placeholder="Buscar en el menú… (ej. camarón, tostada)" class="w-full pl-11 pr-4 py-2.5 rounded-full border border-navy-200 focus:border-navy-500 focus:ring-2 focus:ring-navy-200 outline-none font-body" />
+        </div>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div id="mobile-menu" class="mobile-menu lg:hidden">
+      <nav class="flex flex-col gap-1 px-6 py-4 font-heading font-semibold text-navy-800" aria-label="Navegación móvil">
+        <a href="#menu" class="mobile-nav-link">Menú</a>
+        <a href="#nosotros" class="mobile-nav-link">Por qué elegirnos</a>
+        <a href="#testimonios" class="mobile-nav-link">Testimonios</a>
+        <a href="#ubicacion" class="mobile-nav-link">Ubicación</a>
+        <span id="open-status-mobile" class="inline-flex sm:hidden items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full border mt-2 w-fit">
+          <span class="w-2 h-2 rounded-full" id="open-status-dot-mobile"></span>
+          <span id="open-status-text-mobile">Consultando horario…</span>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" class="hero-section relative overflow-hidden pt-28 pb-16 md:pt-40 md:pb-24">
+      <div class="wave-bg-decoration" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div class="text-center lg:text-left" data-animate="fade-up">
+          <img src="assets/logo/logo-primary.jpg" alt="La Borda Barra Fría" class="h-24 md:h-32 mx-auto lg:mx-0 mb-6 rounded-xl shadow-card" width="180" height="180" />
+
+          <h1 class="font-display font-bold text-4xl sm:text-5xl md:text-6xl text-navy-900 leading-[1.05] mb-4">
+            La Borda <span class="italic text-navy-600">Barra Fría</span>
+          </h1>
+          <p class="font-heading text-lg md:text-2xl text-navy-700 mb-8 max-w-xl mx-auto lg:mx-0">
+            Mariscos frescos preparados al momento.
+          </p>
+
+          <div class="flex flex-wrap justify-center lg:justify-start gap-3">
+            <a id="hero-whatsapp-btn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <i class="fa-brands fa-whatsapp text-lg"></i> Pedir por WhatsApp
+            </a>
+            <a id="hero-maps-btn" href="#" target="_blank" rel="noopener" class="btn btn-outline">
+              <i class="fa-solid fa-location-dot"></i> Cómo llegar
+            </a>
+            <a id="hero-instagram-btn" href="#" target="_blank" rel="noopener" class="btn btn-outline">
+              <i class="fa-brands fa-instagram"></i> Instagram
+            </a>
+          </div>
+        </div>
+
+        <div class="relative" data-animate="fade-up" data-animate-delay="150">
+          <div class="hero-image-frame">
+            <img id="hero-image" src="" alt="" class="w-full h-full object-cover" width="700" height="700" loading="eager" />
+          </div>
+          <i class="fa-solid fa-fish decorative-icon decorative-icon--fish" aria-hidden="true"></i>
+          <i class="fa-solid fa-shrimp decorative-icon decorative-icon--shrimp" aria-hidden="true"></i>
+        </div>
+      </div>
+
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,40 C240,90 480,0 720,30 C960,60 1200,10 1440,40 L1440,90 L0,90 Z"></path></svg>
+      </div>
+    </section>
+
+    <!-- ===================== POR QUÉ ELEGIRNOS ===================== -->
+    <section id="nosotros" class="relative py-16 md:py-24 bg-white overflow-hidden">
+      <div class="section-divider" aria-hidden="true">
+        <svg viewBox="0 0 500 24" class="mx-auto w-64"><path d="M0,12 C40,0 60,24 100,12 C140,0 160,24 200,12 C240,0 260,24 300,12 C340,0 360,24 400,12 C440,0 460,24 500,12" fill="none" /><circle cx="250" cy="12" r="4"/></svg>
+      </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="section-title" data-animate="fade-up">¿Por qué elegirnos?</h2>
+        <p class="section-subtitle" data-animate="fade-up">Sabor del mar, frescura garantizada y la mejor atención de Boca del Río.</p>
+
+        <div id="why-choose-us-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12"></div>
+      </div>
+    </section>
+
+    <!-- ===================== MENÚ ===================== -->
+    <section id="menu" class="relative py-16 md:py-24 bg-navy-50/60 overflow-hidden">
+      <div class="marine-bg-pattern" aria-hidden="true"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <h2 class="section-title" data-animate="fade-up">Nuestro Menú</h2>
+        <p class="section-subtitle" data-animate="fade-up">Elige, personaliza y agrega a tu pedido en segundos.</p>
+
+        <div class="flex flex-wrap items-center justify-center gap-3 mt-10 mb-4" role="tablist" aria-label="Filtrar por categoría">
+          <button class="filter-chip is-active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+          <button class="filter-chip" data-filter="alimentos" role="tab" aria-selected="false">Alimentos</button>
+          <button class="filter-chip" data-filter="bebidas" role="tab" aria-selected="false">Bebidas</button>
+        </div>
+
+        <p id="no-results" class="hidden text-center text-navy-500 font-heading font-semibold py-10">
+          <i class="fa-solid fa-fish-fins mr-2"></i>No encontramos productos con esa búsqueda.
+        </p>
+
+        <h3 id="alimentos-heading" class="menu-category-title">Alimentos</h3>
+        <div id="alimentos-grid" class="grid sm:grid-cols-2 xl:grid-cols-3 gap-6 md:gap-8"></div>
+
+        <h3 id="bebidas-heading" class="menu-category-title mt-14">Bebidas</h3>
+        <div id="bebidas-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6"></div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIOS ===================== -->
+    <section id="testimonios" class="relative py-16 md:py-24 bg-navy-900 text-white overflow-hidden">
+      <div class="wave-bg-decoration wave-bg-decoration--light" aria-hidden="true"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative text-center">
+        <h2 class="section-title text-white" data-animate="fade-up">Lo que dicen nuestros clientes</h2>
+        <p class="section-subtitle text-navy-200" data-animate="fade-up">Historias reales de quienes ya probaron La Borda.</p>
+
+        <div id="testimonials-grid" class="grid md:grid-cols-3 gap-6 mt-12"></div>
+      </div>
+    </section>
+
+    <!-- ===================== UBICACIÓN ===================== -->
+    <section id="ubicacion" class="relative py-16 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="section-title" data-animate="fade-up">Encuéntranos</h2>
+        <p class="section-subtitle" data-animate="fade-up">Visítanos o pide para recoger. Estamos listos para atenderte.</p>
+
+        <div id="local-photos-strip" class="local-photos-strip"></div>
+
+        <div class="grid lg:grid-cols-2 gap-8 mt-12 items-stretch">
+          <div class="rounded-3xl overflow-hidden shadow-card border border-navy-100" data-animate="fade-up">
+            <a id="map-link" href="#" target="_blank" rel="noopener" aria-label="Abrir ubicación en Google Maps" class="block h-full min-h-[320px]">
+              <iframe id="map-iframe" src="" width="100%" height="100%" style="border:0; min-height:320px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de ubicación de La Borda Barra Fría" class="pointer-events-none w-full h-full"></iframe>
+            </a>
+          </div>
+
+          <div class="bg-navy-50 rounded-3xl p-8 md:p-10 shadow-card flex flex-col justify-between" data-animate="fade-up" data-animate-delay="150">
+            <div class="space-y-6">
+              <div class="flex gap-4">
+                <i class="fa-solid fa-location-dot text-navy-600 text-xl mt-1"></i>
+                <div>
+                  <h3 class="font-heading font-bold text-navy-900">Dirección</h3>
+                  <p id="info-address" class="text-navy-700"></p>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <i class="fa-solid fa-phone text-navy-600 text-xl mt-1"></i>
+                <div>
+                  <h3 class="font-heading font-bold text-navy-900">Teléfono</h3>
+                  <p><a id="info-phone" href="#" class="text-navy-700 hover:text-navy-900"></a></p>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <i class="fa-solid fa-clock text-navy-600 text-xl mt-1"></i>
+                <div>
+                  <h3 class="font-heading font-bold text-navy-900 mb-2">Horario</h3>
+                  <ul id="info-hours" class="text-navy-700 text-sm space-y-1"></ul>
+                </div>
+              </div>
+            </div>
+            <a id="location-maps-btn" href="#" target="_blank" rel="noopener" class="btn btn-primary mt-8 w-full sm:w-fit">
+              <i class="fa-solid fa-diamond-turn-right"></i> Iniciar navegación
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="bg-navy-950 text-navy-200 pt-16 pb-8 relative overflow-hidden">
+    <div class="marine-bg-pattern marine-bg-pattern--footer" aria-hidden="true"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <img src="assets/logo/logo-white-on-navy.jpg" alt="La Borda Barra Fría" class="h-16 w-16 rounded-xl mb-4" width="64" height="64" loading="lazy" />
+          <p class="text-sm text-navy-300">Catálogo digital de mariscos frescos. Pide directo por WhatsApp, sin filas ni complicaciones.</p>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-white mb-4">Navegación</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#menu" class="footer-link">Menú</a></li>
+            <li><a href="#nosotros" class="footer-link">Por qué elegirnos</a></li>
+            <li><a href="#testimonios" class="footer-link">Testimonios</a></li>
+            <li><a href="#ubicacion" class="footer-link">Ubicación</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-white mb-4">Contacto</h4>
+          <ul class="space-y-2 text-sm">
+            <li id="footer-address" class="flex gap-2"><i class="fa-solid fa-location-dot mt-1"></i><span></span></li>
+            <li class="flex gap-2"><i class="fa-solid fa-phone mt-1"></i><a id="footer-phone" href="#" class="footer-link"></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-heading font-bold text-white mb-4">Síguenos</h4>
+          <div class="flex gap-3">
+            <a id="footer-instagram" href="#" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a id="footer-whatsapp" href="#" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-navy-800 mt-12 pt-6 text-center text-xs text-navy-400">
+        <p>&copy; <span id="current-year"></span> La Borda Barra Fría. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <div style="padding:2rem;text-align:center;font-family:sans-serif;">
+      <p>La Borda Barra Fría — Av. Vía Muerta 1105, Col. Obrera, Boca del Río, Veracruz. Tel: 938 110 3006.</p>
+      <p>Activa JavaScript para ver el menú interactivo y realizar tu pedido por WhatsApp.</p>
+    </div>
+  </noscript>
+
+  <!-- ===================== BOTONES FLOTANTES ===================== -->
+  <button id="back-to-top" type="button" class="floating-btn back-to-top" aria-label="Volver arriba">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <a id="whatsapp-float" href="#" target="_blank" rel="noopener" class="floating-btn whatsapp-float" aria-label="Pedir por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ===================== CARRITO FLOTANTE ===================== -->
+  <div id="cart-overlay" class="cart-overlay"></div>
+  <aside id="cart-panel" class="cart-panel" aria-label="Carrito de pedido" aria-hidden="true">
+    <div class="flex items-center justify-between px-5 py-4 border-b border-navy-100">
+      <h2 class="font-heading font-bold text-lg text-navy-900"><i class="fa-solid fa-basket-shopping mr-2"></i>Tu pedido</h2>
+      <button id="cart-close" type="button" class="icon-btn" aria-label="Cerrar carrito"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div id="cart-empty" class="cart-empty">
+      <img src="assets/images/mascota-bordin.jpg" alt="Bordín, la mascota de La Borda Barra Fría" class="cart-empty__mascot" width="120" height="120" loading="lazy" onerror="window.__imgFallback && window.__imgFallback(this)" />
+      <p class="text-navy-400 font-heading font-semibold">Tu carrito está vacío</p>
+      <p class="text-navy-300 text-sm mt-1">Agrega productos desde el menú</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="flex items-center justify-between font-heading font-bold text-lg text-navy-900 mb-4">
+        <span>Total</span>
+        <span id="cart-total">$0</span>
+      </div>
+      <button id="cart-whatsapp-btn" type="button" class="btn btn-whatsapp w-full justify-center" disabled>
+        <i class="fa-brands fa-whatsapp text-lg"></i> Enviar pedido por WhatsApp
+      </button>
+      <button id="cart-clear-btn" type="button" class="text-sm text-navy-400 hover:text-red-500 mt-3 w-full text-center transition-colors">
+        Vaciar carrito
+      </button>
+    </div>
+  </aside>
+
+  <!-- ===================== MODAL DE PRODUCTO ===================== -->
+  <div id="product-modal-overlay" class="modal-overlay"></div>
+  <div id="product-modal" class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-name" aria-hidden="true">
+    <button id="modal-close" type="button" class="icon-btn modal-close-btn" aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+    <img id="modal-product-image" src="" alt="" class="modal-product-image" width="500" height="300" />
+    <div class="p-6">
+      <h3 id="modal-product-name" class="font-heading font-bold text-2xl text-navy-900"></h3>
+      <p id="modal-product-desc" class="text-navy-500 text-sm mt-1"></p>
+      <p id="modal-product-price" class="font-heading font-bold text-navy-700 text-xl mt-2"></p>
+
+      <div id="modal-options" class="mt-5 space-y-5"></div>
+
+      <div class="flex items-center justify-between mt-6 pt-5 border-t border-navy-100">
+        <div class="qty-stepper">
+          <button id="modal-qty-minus" type="button" aria-label="Reducir cantidad">−</button>
+          <span id="modal-qty-value">1</span>
+          <button id="modal-qty-plus" type="button" aria-label="Aumentar cantidad">+</button>
+        </div>
+        <button id="modal-add-btn" type="button" class="btn btn-primary">
+          <i class="fa-solid fa-plus"></i> Agregar al pedido
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contenedor de notificaciones (toast) -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
